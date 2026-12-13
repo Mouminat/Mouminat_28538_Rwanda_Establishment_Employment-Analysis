@@ -261,7 +261,7 @@ Open the local URL printed by Streamlit in the terminal.
 In the verified project setup, the dashboard ran at:
 
 ```text
-[http://localhost:8504](http://localhost:8501)
+[http://localhost:8501](url)
 ```
 
 The port may differ if another application is already using it.
