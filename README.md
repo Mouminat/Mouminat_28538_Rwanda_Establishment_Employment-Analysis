@@ -13,7 +13,7 @@ The dashboard provides read-only access to establishment and employment summarie
 | Item | Details |
 |---|---|
 | Project | Rwanda Establishment Distribution and Employment Analysis System |
-| Student | Mouminat Kampire |
+| Student | Mouminat Kampire Uwababyeyi|
 | Student ID | 28538 |
 | Group | C |
 | Course | INSY 8311 – Database Development with PL/SQL |
