@@ -81,6 +81,8 @@ The design and database documentation are organized within the relevant project 
 
 The project includes procedures, functions, a reporting package and analytical SQL.
 
+[https://drive.google.com/file/d/1e6siPfkpS5n7wO-KoY1ot_uY62Zd2IhH/view?usp=sharing]
+
 Implemented reporting procedures include:
 
 - `P_REFRESH_DISTRICT_SNAPSHOT`
