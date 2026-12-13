@@ -43,7 +43,7 @@ This project organizes the census data in Oracle and provides database reports a
 **Source:** National Institute of Statistics of Rwanda (NISR), Rwanda Establishment Census 2023.
 
 **Dataset catalogue:**  
-https://statistics.gov.rw/data-sources/censuses/Establishment-Census/establishment-census-2023
+[https://statistics.gov.rw/data-sources/censuses/Establishment-Census/establishment-census-2023](url)
 
 The implemented database and dashboard currently report:
 
@@ -57,7 +57,7 @@ The implemented database and dashboard currently report:
 Employment totals are based on the employment summary view used by the project. Establishment-size categories are displayed using the source category codes. Labels should only be added where supported by the official source documentation.
 
 **Microdata catalogue:**
-https://microdata.statistics.gov.rw/index.php/catalog/112/overview
+[https://microdata.statistics.gov.rw/index.php/catalog/112/overview](url)
 
 ## System Components
 
@@ -261,7 +261,7 @@ Open the local URL printed by Streamlit in the terminal.
 In the verified project setup, the dashboard ran at:
 
 ```text
-http://localhost:8504
+[http://localhost:8504](http://localhost:8501)
 ```
 
 The port may differ if another application is already using it.
