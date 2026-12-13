@@ -76,7 +76,7 @@ The database design work includes:
 - Relational tables and relationships.
 
 The design and database documentation are organized within the relevant project phase folders.
-
+[link](https://drive.google.com/file/d/1dUon5WKpqdkCQ5TzlfpPnccoVQjUgC4D/view?usp=sharing)
 ### 3. PL/SQL Reporting and Analysis
 
 The project includes procedures, functions, a reporting package and analytical SQL.
@@ -294,7 +294,8 @@ The project data pipeline contains eight stages:
 7. **Innovation** – Streamlit dashboard connected to the Oracle database.
 8. **Final results** – dashboard summaries and establishment and employment insights.
 
-See `docs/pipeline/data_pipeline.png` and `docs/pipeline/README.md`.
+See `docs/pipeline/data_pipeline.png` and `docs/pipeline/README.md`
+
 
 ## Presentation
 
