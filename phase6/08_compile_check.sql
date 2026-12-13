@@ -1,0 +1,16 @@
+-- INSY 8311 | Rwanda Establishment Distribution and Employment Analysis System
+-- Student: Mouminat Kampire | ID: 28538 | Group: C
+-- Schema: MOUMINAT_PROJECT | Oracle 21c XE
+
+SELECT object_name,object_type,status FROM user_objects
+WHERE object_name IN('HOLIDAYS','EMPLOYMENT_AUDIT_LOG','FN_IS_WEEKDAY',
+ 'FN_IS_PUBLIC_HOLIDAY','FN_IS_RESTRICTED_DAY','P_LOG_EMPLOYMENT_ATTEMPT',
+ 'P_SAFE_DISTRICT_LOOKUP','TRG_EMP_BI_POLICY','TRG_EMP_BU_POLICY',
+ 'TRG_EMP_BD_POLICY','TRG_EMP_AUDIT_COMPOUND')
+ORDER BY object_type,object_name;
+
+SELECT name,type,line,position,text FROM user_errors
+WHERE name IN('FN_IS_WEEKDAY','FN_IS_PUBLIC_HOLIDAY','FN_IS_RESTRICTED_DAY',
+ 'P_LOG_EMPLOYMENT_ATTEMPT','P_SAFE_DISTRICT_LOOKUP','TRG_EMP_BI_POLICY',
+ 'TRG_EMP_BU_POLICY','TRG_EMP_BD_POLICY','TRG_EMP_AUDIT_COMPOUND')
+ORDER BY name,sequence;

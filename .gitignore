@@ -1,0 +1,21 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+
+/Phase 2/docs - Shortcut.lnk
+/Rwanda_Establishment_Employment_Analytics_Presentation.pptx

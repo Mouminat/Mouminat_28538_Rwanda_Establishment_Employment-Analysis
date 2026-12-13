@@ -1,0 +1,35 @@
+-- INSY 8311 - Database Development with PL/SQL
+-- Student: Mouminat
+-- Student ID: 28538
+-- Group: C
+-- Project: Rwanda Establishment Distribution and Employment Analysis System
+-- Task 1: Create and Configure Pluggable Database
+
+SHOW USER;
+SHOW CON_NAME;
+
+SELECT NAME
+FROM V$DATAFILE
+WHERE CON_ID = 2;
+
+SELECT NAME
+FROM V$TEMPFILE
+WHERE CON_ID = 2;
+
+CREATE PLUGGABLE DATABASE grpc_28538_mouminat_estemp_db
+ADMIN USER mouminat_admin
+IDENTIFIED BY "YOUR_PASSWORD_HERE"
+FILE_NAME_CONVERT = (
+    'C:\APP\IHSAN\PRODUCT\21C\ORADATA\XE\PDBSEED\',
+    'C:\APP\IHSAN\PRODUCT\21C\ORADATA\XE\GRPC_28538_MOUMINAT_ESTEMP_DB_'
+);
+
+
+ALTER PLUGGABLE DATABASE grpc_28538_mouminat_estemp_db OPEN;
+
+ALTER PLUGGABLE DATABASE grpc_28538_mouminat_estemp_db SAVE STATE;
+
+
+SELECT NAME, OPEN_MODE
+FROM V$PDBS
+WHERE NAME = 'GRPC_28538_MOUMINAT_ESTEMP_DB';
